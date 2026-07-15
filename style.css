@@ -20,7 +20,7 @@ header {
     justify-content: space-between;
     align-items: center;
 
-    padding: 20px 30px;
+    padding: 20px 5em;
     border-bottom: 1px solid #804229;
 }
 
@@ -190,6 +190,8 @@ h5 {
 .timeline {
     position: relative;
     padding: 100px 8%;
+    margin-top: 5em;
+    margin-bottom: em;
 }
 
 
@@ -327,6 +329,18 @@ h5 {
     font-weight: bold;
 }
 
+.divider1 {
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+}
+
+.divider1 img {
+    width: 80vw;
+    display: block;
+    margin: 0 auto;
+    transform: rotate(180deg);
+}
+
 .divider {
     width: 100vw;
     margin-left: calc(50% - 50vw);
@@ -353,7 +367,7 @@ h5 {
 /* FOOTER */
 
 footer {
-    background: #8d8d8d;
+    background: #804229;
     color: white;
 
     display: flex;
@@ -363,8 +377,29 @@ footer {
     padding: 40px 80px;
 }
 
+.logo-footer a {
+    color: #ffff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
 .footer-links a {
     color: white;
     text-decoration: none;
     margin-left: 25px;
+}
+
+.menu-footer {
+    display: flex;
+    gap: 30px;
+}
+
+.menu-footer a {
+    color: #ffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.menu-footer a:hover {
+    color: #f3f0e8;
 }
