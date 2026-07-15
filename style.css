@@ -94,6 +94,12 @@ h5 {
     color: #804229;
 }
 
+p {
+    font-size: 1rem;
+    font-family: 'Segoe UI';
+    font-weight: 400;
+}
+
 /* HERO */
 
 .hero {
@@ -110,7 +116,7 @@ h5 {
     margin-bottom: 0;
 }
 
-
+/* -- INDEX -- */
 
 /* ABOUT */
 
@@ -245,7 +251,7 @@ h5 {
 
 /* PORTFOLIO */
 
-.portfolio {
+.portfolios {
     padding: 0em 120px;
 }
 
@@ -402,4 +408,141 @@ footer {
 
 .menu-footer a:hover {
     color: #f3f0e8;
+}
+
+/* -- INDEX -- */
+
+/* -- PORTFOLIO -- */
+
+.portfolio {
+    padding: 0em 120px;
+}
+
+.portfolio img {
+    display: block;
+    margin: 0 auto 0em auto;
+    /* Midtstill bildet med auto-margins */
+    width: 60%;
+}
+
+
+.portfolio-content h4 {
+    color: #ff6b00;
+    padding-bottom: 0.2em;
+    padding-top: 8em;
+}
+
+.portfolio-content p {
+    color: #804229;
+    padding-bottom: 0.8em;
+}
+
+.portfolio-content ul {
+    color: #804229;
+}
+
+.portfolio-content {
+    text-align: left;
+    max-width: 60%;
+    margin-left: 20%;
+}
+
+.portfolio-content ul {
+    padding-left: 0;
+    margin-left: 0;
+    list-style-position: inside;
+}
+
+.portfolio_div {
+    display: flex;
+    align-items: start;
+    gap: 4rem;
+    margin: 0 auto;
+}
+
+.portfolio_text {
+    flex: 1;
+}
+
+.portfolio_div img {
+    flex: 1;
+    width: 45%;
+    height: auto;
+}
+
+.color-grid {
+    display: grid;
+    gap: 40px;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+.row-1 {
+    grid-template-columns: repeat(8, 50px);
+}
+
+.row-2 {
+    grid-template-columns: repeat(6, 50px);
+}
+
+.row-3 {
+    grid-template-columns: repeat(4, 50px);
+}
+
+.color {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.portfolio_img_3 {
+    display: flex;
+    align-items: flex-start;
+    /* toppstill bildene */
+    justify-content: space-between;
+    /* mellomrom mellom */
+    gap: 2rem;
+    /* ekstra avstand */
+    padding-top: 2em;
+    padding-bottom: 2em;
+}
+
+.portfolio_img_3 img {
+    width: 30%;
+    height: auto;
+    display: block;
+}
+
+
+.video-demo img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+}
+
+
+
+.rightul {
+    position: relative;
+    left: 25%;
+    text-align: right;
+    padding-bottom: 4em;
+    margin-top: 8em;
+}
+
+.upkip-page h2,
+.upkip-page .portfolio-content h4 {
+    color: #0693E3;
+}
+
+.img-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2em;
+}
+
+.img-column img {
+    width: 100%;
+    height: auto;
+    display: block;
 }
