@@ -100,6 +100,23 @@ p {
     font-weight: 400;
 }
 
+/* FARGETEMAER */
+
+.upkip-page h2,
+.upkip-page .portfolio-content h4 {
+    color: #0693E3;
+}
+
+.boddi-page h2,
+.boddi-page .portfolio-content h4 {
+    color: #24CC94;
+}
+
+.safestay-page h2,
+.safestay-page .portfolio-content h4 {
+    color: #B7A5E7;
+}
+
 /* HERO */
 
 .hero {
@@ -489,6 +506,10 @@ footer {
     grid-template-columns: repeat(4, 50px);
 }
 
+.row-5 {
+    grid-template-columns: repeat(5, 50px);
+}
+
 .color {
     width: 50px;
     height: 50px;
@@ -513,6 +534,24 @@ footer {
     display: block;
 }
 
+.portfolio_img_2 {
+    display: flex;
+    align-items: flex-start;
+    /* toppstill bildene */
+    justify-content: space-between;
+    /* mellomrom mellom */
+    gap: 2rem;
+    /* ekstra avstand */
+    padding-top: 2em;
+    padding-bottom: 2em;
+}
+
+.portfolio_img_2 img {
+    width: 50%;
+    height: auto;
+    display: block;
+}
+
 
 .video-demo img {
     width: 100%;
@@ -530,9 +569,8 @@ footer {
     margin-top: 8em;
 }
 
-.upkip-page h2,
-.upkip-page .portfolio-content h4 {
-    color: #0693E3;
+.rightul h4 {
+    padding-top: 0%;
 }
 
 .img-column {
