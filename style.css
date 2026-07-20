@@ -587,6 +587,36 @@ footer {
     display: block;
 }
 
+.carousel {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+}
+
+.carousel img {
+    min-width: 70%;
+    max-width: 70%;
+    height: auto;
+}
+
+.carousel::-webkit-scrollbar {
+    height: 10px;
+}
+
+.carousel::-webkit-scrollbar-track {
+    background: #f3f0e8;
+    border-radius: 10px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+    background: #ff6b00;
+    border-radius: 10px;
+}
+
+.carousel::-webkit-scrollbar-thumb:hover {
+    background: #e05f00;
+}
+
 /* Mobil */
 
 @media screen and (max-width: 768px) {
@@ -825,8 +855,9 @@ footer {
     .row-5 {
         grid-template-columns: repeat(auto-fit, minmax(40px, 1fr));
     }
+}
 
-    /* Footer */
-    footer {
-        padding: 20px 2em;
-    }
+/* Footer */
+footer {
+    padding: 20px 2em;
+}
